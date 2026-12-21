@@ -1,7 +1,7 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-21T08:01:03+00:00",
-  "data_as_of": "2026-12-21",
+  "generated_at": "2026-12-21T17:57:50+00:00",
+  "data_as_of": "2026-12-22",
   "source_mode": "web_refresh",
   "report": {
     "title": "Мониторинг показателей российской экономики и мировых товарных рынков",
@@ -4876,7 +4876,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-22"
       ],
       "values": [
         73.8757,
@@ -6354,7 +6355,8 @@
         83.3603,
         83.7233,
         83.2852,
-        83.4458
+        83.4458,
+        83.2114
       ]
     },
     "rubeur": {
@@ -7845,7 +7847,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-22"
       ],
       "values": [
         90.7932,
@@ -9323,7 +9326,8 @@
         89.6457,
         89.8602,
         89.1485,
-        89.3788
+        89.3788,
+        89.0695
       ]
     },
     "rubcny": {
@@ -10814,7 +10818,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-22"
       ],
       "values": [
         11.2956,
@@ -12292,7 +12297,8 @@
         12.3735,
         12.4212,
         12.3969,
-        12.3702
+        12.3702,
+        12.3718
       ]
     },
     "brent": {
@@ -15463,7 +15469,7 @@
         89.43,
         90.58,
         90.64,
-        89.74
+        90.06
       ]
     },
     "urals": {
@@ -19170,7 +19176,7 @@
         69.77,
         70.92,
         70.98,
-        70.08
+        72.87
       ]
     },
     "ttf": {
@@ -22339,7 +22345,7 @@
         777.44,
         785.61,
         757.7,
-        749.74
+        755.31
       ]
     },
     "ara": {
@@ -22556,7 +22562,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "values": [
         129.5,
@@ -22760,7 +22767,8 @@
         128.5,
         126.55,
         128.35,
-        128.1
+        128.1,
+        127.8
       ]
     },
     "lme": {
@@ -25883,7 +25891,7 @@
         2643.75,
         2737,
         2741,
-        2720.75
+        2709
       ]
     },
     "wheat": {
@@ -39778,16 +39786,16 @@
   "status": {
     "key_rate": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:57:11+00:00",
+      "updated_at": "2026-12-21T17:52:17+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-21",
       "merged_latest": "2026-12-21",
-      "new_points": 1,
-      "changed_points": 1
+      "new_points": 0,
+      "changed_points": 0
     },
     "cpi": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:57:13+00:00",
+      "updated_at": "2026-12-21T17:52:19+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-14",
       "merged_latest": "2026-12-14",
@@ -39796,34 +39804,34 @@
     },
     "rubusd": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:57:11+00:00",
+      "updated_at": "2026-12-21T17:52:17+00:00",
       "message": "Обновлено с веб-источника",
-      "fetched_latest": "2026-12-19",
-      "merged_latest": "2026-12-19",
-      "new_points": 0,
-      "changed_points": 0
+      "fetched_latest": "2026-12-22",
+      "merged_latest": "2026-12-22",
+      "new_points": 1,
+      "changed_points": 1
     },
     "rubeur": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:57:11+00:00",
+      "updated_at": "2026-12-21T17:52:18+00:00",
       "message": "Обновлено с веб-источника",
-      "fetched_latest": "2026-12-19",
-      "merged_latest": "2026-12-19",
-      "new_points": 0,
-      "changed_points": 0
+      "fetched_latest": "2026-12-22",
+      "merged_latest": "2026-12-22",
+      "new_points": 1,
+      "changed_points": 1
     },
     "rubcny": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:57:11+00:00",
+      "updated_at": "2026-12-21T17:52:18+00:00",
       "message": "Обновлено с веб-источника",
-      "fetched_latest": "2026-12-19",
-      "merged_latest": "2026-12-19",
-      "new_points": 0,
-      "changed_points": 0
+      "fetched_latest": "2026-12-22",
+      "merged_latest": "2026-12-22",
+      "new_points": 1,
+      "changed_points": 1
     },
     "brent": {
       "state": "ok",
-      "updated_at": "2026-12-21T08:01:03+00:00",
+      "updated_at": "2026-12-21T17:57:49+00:00",
       "message": "Обновлено из таблицы ProFinance через Chromium",
       "fetched_latest": "2026-12-21",
       "merged_latest": "2026-12-21",
@@ -39832,7 +39840,7 @@
     },
     "urals": {
       "state": "ok",
-      "updated_at": "2026-12-21T08:01:03+00:00",
+      "updated_at": "2026-12-21T17:57:50+00:00",
       "message": "Обновлено из таблицы ProFinance через Chromium",
       "fetched_latest": "2026-12-21",
       "merged_latest": "2026-12-21",
@@ -39841,7 +39849,7 @@
     },
     "ttf": {
       "state": "ok",
-      "updated_at": "2026-12-21T08:01:03+00:00",
+      "updated_at": "2026-12-21T17:57:50+00:00",
       "message": "Обновлено из таблицы ProFinance через Chromium",
       "fetched_latest": "2026-12-21",
       "merged_latest": "2026-12-21",
@@ -39850,16 +39858,16 @@
     },
     "ara": {
       "state": "ok",
-      "updated_at": "2026-12-21T08:01:03+00:00",
+      "updated_at": "2026-12-21T17:57:50+00:00",
       "message": "Обновлено из таблицы ProFinance через Chromium",
-      "fetched_latest": "2026-12-18",
-      "merged_latest": "2026-12-18",
-      "new_points": 0,
-      "changed_points": 0
+      "fetched_latest": "2026-12-21",
+      "merged_latest": "2026-12-21",
+      "new_points": 1,
+      "changed_points": 1
     },
     "lme": {
       "state": "ok",
-      "updated_at": "2026-12-21T08:01:03+00:00",
+      "updated_at": "2026-12-21T17:57:50+00:00",
       "message": "Обновлено из таблицы ProFinance через Chromium",
       "fetched_latest": "2026-12-21",
       "merged_latest": "2026-12-21",
@@ -39868,22 +39876,18 @@
     },
     "wheat": {
       "state": "error",
-      "updated_at": "2026-12-21T07:57:29+00:00",
+      "updated_at": "2026-12-21T17:52:33+00:00",
       "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))"
     },
     "oil": {
       "state": "error",
-      "updated_at": "2026-12-21T07:57:37+00:00",
+      "updated_at": "2026-12-21T17:52:41+00:00",
       "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))"
     },
     "hormuz": {
-      "state": "ok",
-      "updated_at": "2026-12-21T08:01:03+00:00",
-      "message": "Обновлено с ArcGIS / IMF PortWatch",
-      "fetched_latest": "2026-12-13",
-      "merged_latest": "2026-12-13",
-      "new_points": 0,
-      "changed_points": 0
+      "state": "error",
+      "updated_at": "2026-12-21T17:57:50+00:00",
+      "message": "ArcGIS: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9316 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
     },
     "production_index": {
       "state": "ok",
@@ -39896,7 +39900,7 @@
     },
     "exports": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:51+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из ежемесячной книги внешней торговли товарами ЦБ РФ",
       "fetched_latest": "2026-10-31",
       "merged_latest": "2026-10-31",
@@ -39905,7 +39909,7 @@
     },
     "imports": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:51+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из ежемесячной книги внешней торговли товарами ЦБ РФ",
       "fetched_latest": "2026-10-31",
       "merged_latest": "2026-10-31",
@@ -39921,56 +39925,54 @@
     },
     "ati_ftl": {
       "state": "error",
-      "updated_at": "2026-12-21T07:57:20+00:00",
+      "updated_at": "2026-12-21T17:52:26+00:00",
       "message": "401 Client Error: Unauthorized for url: https://api.ati.su/index/license/v1/general_index_dynamic"
     },
     "erai_composite": {
-      "state": "ok",
-      "updated_at": "2026-12-21T07:57:41+00:00",
-      "message": "Обновлено из официального JSON index1520.com",
-      "fetched_latest": "2026-11-30",
-      "merged_latest": "2026-11-30",
-      "new_points": 0,
-      "changed_points": 0
+      "state": "stale",
+      "updated_at": "2026-12-21T17:55:39+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. официальный JSON: HTTPSConnectionPool(host='index1520.com', port=443): Read timed out. (read timeout=45); резервный график: Page.goto: net::ERR_TIMED_OUT at https://index1520.com/\nCall log:\n  - navigating to \"https://index1520.com/\", waiting until \"domcontentloaded\"\n",
+      "last_success_at": "2026-12-21T07:57:41+00:00",
+      "merged_latest": "2026-11-30"
     },
     "wci_composite": {
       "state": "stale",
-      "updated_at": "2026-12-21T07:57:41+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-21T01:41:51+00:00",
+      "updated_at": "2026-12-21T17:55:39+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2026-12-21T07:57:41+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_rotterdam": {
       "state": "stale",
-      "updated_at": "2026-12-21T07:57:41+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-21T01:41:51+00:00",
+      "updated_at": "2026-12-21T17:55:39+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2026-12-21T07:57:41+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_genoa": {
       "state": "stale",
-      "updated_at": "2026-12-21T07:57:41+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-21T01:41:51+00:00",
+      "updated_at": "2026-12-21T17:55:39+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2026-12-21T07:57:41+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_los_angeles": {
       "state": "stale",
-      "updated_at": "2026-12-21T07:57:41+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-21T01:41:51+00:00",
+      "updated_at": "2026-12-21T17:55:39+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2026-12-21T07:57:41+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_new_york": {
       "state": "stale",
-      "updated_at": "2026-12-21T07:57:41+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-21T01:41:51+00:00",
+      "updated_at": "2026-12-21T17:55:39+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2026-12-21T07:57:41+00:00",
       "merged_latest": "2026-11-26"
     },
     "macro_survey_cpi": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -39979,7 +39981,7 @@
     },
     "macro_survey_key_rate": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -39988,7 +39990,7 @@
     },
     "macro_survey_gdp": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -39997,7 +39999,7 @@
     },
     "macro_survey_exports": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40006,7 +40008,7 @@
     },
     "macro_survey_imports": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40015,7 +40017,7 @@
     },
     "macro_survey_usdrub": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40024,7 +40026,7 @@
     },
     "macro_survey_oil": {
       "state": "ok",
-      "updated_at": "2026-12-21T07:58:52+00:00",
+      "updated_at": "2026-12-21T17:55:40+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40033,22 +40035,23 @@
     }
   },
   "refresh_summary": {
-    "successes": 22,
-    "failures": 9,
-    "skipped": 0,
+    "successes": 19,
+    "failures": 10,
+    "skipped": 2,
     "total": 31,
-    "actual_changed_points": 5,
-    "updated_at": "2026-12-21T08:01:03+00:00",
+    "actual_changed_points": 8,
+    "updated_at": "2026-12-21T17:57:50+00:00",
     "failed_sources": {
       "ati_ftl": "401 Client Error: Unauthorized for url: https://api.ati.su/index/license/v1/general_index_dynamic",
       "wheat": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
       "oil": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
-      "wci_composite": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_rotterdam": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_genoa": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_los_angeles": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_new_york": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "road_freight": "Росстат: месячные данные автоперевозок не получены: PerevGruz_01-2026.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_01-2026.xlsx; PerevGruz_12-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_12-2025.xlsx; PerevGruz_11-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_11-2025.xlsx; PerevGruz_10-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_10-2025.xlsx; PerevGruz_09-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_09-2025.xlsx; PerevGruz_08-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_08-2025.xlsx; PerevGruz_07-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_07-2025.xlsx; PerevGruz_06-2025.xlsx: 404 Client Error: Not Found for url: https"
+      "erai_composite": "официальный JSON: HTTPSConnectionPool(host='index1520.com', port=443): Read timed out. (read timeout=45); резервный график: Page.goto: net::ERR_TIMED_OUT at https://index1520.com/\nCall log:\n  - navigating to \"https://index1520.com/\", waiting until \"domcontentloaded\"\n",
+      "wci_composite": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_rotterdam": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_genoa": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_los_angeles": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_new_york": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "hormuz": "ArcGIS: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (9316 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
     }
   }
 }
