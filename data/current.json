@@ -1,6 +1,6 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-25T21:59:20+00:00",
+  "generated_at": "2026-12-26T01:55:19+00:00",
   "data_as_of": "2026-12-26",
   "source_mode": "web_refresh",
   "report": {
@@ -20816,7 +20816,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "values": [
         186.77,
@@ -22397,6 +22398,7 @@
         756.8,
         783.4,
         730.44,
+        715.64,
         715.64
       ]
     },
@@ -39892,7 +39894,7 @@
   "status": {
     "key_rate": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:27+00:00",
+      "updated_at": "2026-12-26T01:51:27+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-25",
       "merged_latest": "2026-12-25",
@@ -39901,7 +39903,7 @@
     },
     "cpi": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:29+00:00",
+      "updated_at": "2026-12-26T01:51:31+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-21",
       "merged_latest": "2026-12-21",
@@ -39910,7 +39912,7 @@
     },
     "rubusd": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:27+00:00",
+      "updated_at": "2026-12-26T01:51:28+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-26",
       "merged_latest": "2026-12-26",
@@ -39919,7 +39921,7 @@
     },
     "rubeur": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:27+00:00",
+      "updated_at": "2026-12-26T01:51:28+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-26",
       "merged_latest": "2026-12-26",
@@ -39928,7 +39930,7 @@
     },
     "rubcny": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:28+00:00",
+      "updated_at": "2026-12-26T01:51:28+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-26",
       "merged_latest": "2026-12-26",
@@ -39936,43 +39938,63 @@
       "changed_points": 0
     },
     "brent": {
-      "state": "error",
-      "updated_at": "2026-12-25T21:59:20+00:00",
-      "message": "Browser parser: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/brent/lc91h\", waiting until \"domcontentloaded\"\n"
+      "state": "ok",
+      "updated_at": "2026-12-26T01:55:18+00:00",
+      "message": "Обновлено из таблицы ProFinance через Chromium",
+      "fetched_latest": "2026-12-24",
+      "merged_latest": "2026-12-24",
+      "new_points": 0,
+      "changed_points": 0
     },
     "urals": {
-      "state": "error",
-      "updated_at": "2026-12-25T21:59:20+00:00",
-      "message": "Browser parser: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.profinance.ru/charts/urals_med/lc91h\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/urals_med/lc91h\", waiting until \"domcontentloaded\"\n"
+      "state": "ok",
+      "updated_at": "2026-12-26T01:55:18+00:00",
+      "message": "Обновлено из таблицы ProFinance через Chromium",
+      "fetched_latest": "2026-12-24",
+      "merged_latest": "2026-12-24",
+      "new_points": 0,
+      "changed_points": 0
     },
     "ttf": {
-      "state": "error",
-      "updated_at": "2026-12-25T21:59:20+00:00",
-      "message": "Browser parser: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/ttfusd1000/lc91h\", waiting until \"domcontentloaded\"\n"
+      "state": "ok",
+      "updated_at": "2026-12-26T01:55:18+00:00",
+      "message": "Обновлено из таблицы ProFinance через Chromium",
+      "fetched_latest": "2026-12-25",
+      "merged_latest": "2026-12-25",
+      "new_points": 1,
+      "changed_points": 1
     },
     "ara": {
-      "state": "error",
-      "updated_at": "2026-12-25T21:59:20+00:00",
-      "message": "Browser parser: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.profinance.ru/charts/coaleu/lc91h\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/coaleu/lc91h\", waiting until \"domcontentloaded\"\n"
+      "state": "ok",
+      "updated_at": "2026-12-26T01:55:18+00:00",
+      "message": "Обновлено из таблицы ProFinance через Chromium",
+      "fetched_latest": "2026-12-24",
+      "merged_latest": "2026-12-24",
+      "new_points": 0,
+      "changed_points": 0
     },
     "lme": {
-      "state": "error",
-      "updated_at": "2026-12-25T21:59:20+00:00",
-      "message": "Browser parser: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.profinance.ru/charts/aluminum/lc91h\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/aluminum/lc91h\", waiting until \"domcontentloaded\"\n"
+      "state": "ok",
+      "updated_at": "2026-12-26T01:55:18+00:00",
+      "message": "Обновлено из таблицы ProFinance через Chromium",
+      "fetched_latest": "2026-12-24",
+      "merged_latest": "2026-12-24",
+      "new_points": 0,
+      "changed_points": 0
     },
     "wheat": {
       "state": "error",
-      "updated_at": "2026-12-25T21:42:44+00:00",
+      "updated_at": "2026-12-26T01:51:48+00:00",
       "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))"
     },
     "oil": {
       "state": "error",
-      "updated_at": "2026-12-25T21:42:52+00:00",
+      "updated_at": "2026-12-26T01:51:57+00:00",
       "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))"
     },
     "hormuz": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:59:20+00:00",
+      "updated_at": "2026-12-26T01:55:19+00:00",
       "message": "Обновлено с ArcGIS / IMF PortWatch",
       "fetched_latest": "2026-12-20",
       "merged_latest": "2026-12-20",
@@ -39981,7 +40003,7 @@
     },
     "production_index": {
       "state": "ok",
-      "updated_at": "2026-12-25T02:44:07+00:00",
+      "updated_at": "2026-12-26T01:53:04+00:00",
       "message": "Обновлено из официальной таблицы Росстата",
       "fetched_latest": "2026-09-30",
       "merged_latest": "2026-09-30",
@@ -39990,7 +40012,7 @@
     },
     "exports": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из ежемесячной книги внешней торговли товарами ЦБ РФ",
       "fetched_latest": "2026-10-31",
       "merged_latest": "2026-10-31",
@@ -39999,7 +40021,7 @@
     },
     "imports": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из ежемесячной книги внешней торговли товарами ЦБ РФ",
       "fetched_latest": "2026-10-31",
       "merged_latest": "2026-10-31",
@@ -40007,20 +40029,22 @@
       "changed_points": 0
     },
     "road_freight": {
-      "state": "stale",
-      "updated_at": "2026-12-25T02:43:39+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Росстат: месячные данные автоперевозок не получены: PerevGruz_01-2026.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_01-2026.xlsx; PerevGruz_12-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_12-2025.xlsx; PerevGruz_11-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_11-2025.xlsx; PerevGruz_10-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_10-2025.xlsx; PerevGruz_09-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_09-2025.xlsx; PerevGruz_08-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_08-2025.xlsx; PerevGruz_07-2025.xlsx: 404 Client Error: Not Found for url: https://rosstat.gov.ru/storage/mediabank/PerevGruz_07-",
-      "last_success_at": "2026-12-24T03:45:35+00:00",
-      "merged_latest": "2026-09-30"
+      "state": "ok",
+      "updated_at": "2026-12-26T01:52:34+00:00",
+      "message": "Обновлено из официальной таблицы Росстата",
+      "fetched_latest": "2026-09-30",
+      "merged_latest": "2026-09-30",
+      "new_points": 0,
+      "changed_points": 0
     },
     "ati_ftl": {
       "state": "error",
-      "updated_at": "2026-12-25T21:42:36+00:00",
+      "updated_at": "2026-12-26T01:51:39+00:00",
       "message": "401 Client Error: Unauthorized for url: https://api.ati.su/index/license/v1/general_index_dynamic"
     },
     "erai_composite": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:52:01+00:00",
       "message": "Обновлено из официального JSON index1520.com",
       "fetched_latest": "2026-11-30",
       "merged_latest": "2026-11-30",
@@ -40029,42 +40053,42 @@
     },
     "wci_composite": {
       "state": "stale",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:52:01+00:00",
       "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-25T16:54:45+00:00",
+      "last_success_at": "2026-12-25T21:42:57+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_rotterdam": {
       "state": "stale",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:52:01+00:00",
       "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-25T16:54:45+00:00",
+      "last_success_at": "2026-12-25T21:42:57+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_genoa": {
       "state": "stale",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:52:01+00:00",
       "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-25T16:54:45+00:00",
+      "last_success_at": "2026-12-25T21:42:57+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_los_angeles": {
       "state": "stale",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:52:01+00:00",
       "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-25T16:54:45+00:00",
+      "last_success_at": "2026-12-25T21:42:57+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_new_york": {
       "state": "stale",
-      "updated_at": "2026-12-25T21:42:57+00:00",
+      "updated_at": "2026-12-26T01:52:01+00:00",
       "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2026-12-25T16:54:45+00:00",
+      "last_success_at": "2026-12-25T21:42:57+00:00",
       "merged_latest": "2026-11-26"
     },
     "macro_survey_cpi": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40073,7 +40097,7 @@
     },
     "macro_survey_key_rate": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40082,7 +40106,7 @@
     },
     "macro_survey_gdp": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40091,7 +40115,7 @@
     },
     "macro_survey_exports": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40100,7 +40124,7 @@
     },
     "macro_survey_imports": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40109,7 +40133,7 @@
     },
     "macro_survey_usdrub": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40118,7 +40142,7 @@
     },
     "macro_survey_oil": {
       "state": "ok",
-      "updated_at": "2026-12-25T21:42:58+00:00",
+      "updated_at": "2026-12-26T01:53:06+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40127,12 +40151,12 @@
     }
   },
   "refresh_summary": {
-    "successes": 16,
-    "failures": 13,
-    "skipped": 2,
+    "successes": 23,
+    "failures": 8,
+    "skipped": 0,
     "total": 31,
-    "actual_changed_points": 0,
-    "updated_at": "2026-12-25T21:59:20+00:00",
+    "actual_changed_points": 1,
+    "updated_at": "2026-12-26T01:55:19+00:00",
     "failed_sources": {
       "ati_ftl": "401 Client Error: Unauthorized for url: https://api.ati.su/index/license/v1/general_index_dynamic",
       "wheat": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
@@ -40141,12 +40165,7 @@
       "wci_shanghai_rotterdam": "Drewry WCI: недельные даты не совпадают с точками графика",
       "wci_shanghai_genoa": "Drewry WCI: недельные даты не совпадают с точками графика",
       "wci_shanghai_los_angeles": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_new_york": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "brent": "Browser parser: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/brent/lc91h\", waiting until \"domcontentloaded\"\n",
-      "urals": "Browser parser: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.profinance.ru/charts/urals_med/lc91h\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/urals_med/lc91h\", waiting until \"domcontentloaded\"\n",
-      "ttf": "Browser parser: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/ttfusd1000/lc91h\", waiting until \"domcontentloaded\"\n",
-      "ara": "Browser parser: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.profinance.ru/charts/coaleu/lc91h\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/coaleu/lc91h\", waiting until \"domcontentloaded\"\n",
-      "lme": "Browser parser: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.profinance.ru/charts/aluminum/lc91h\nCall log:\n  - navigating to \"https://www.profinance.ru/charts/aluminum/lc91h\", waiting until \"domcontentloaded\"\n"
+      "wci_shanghai_new_york": "Drewry WCI: недельные даты не совпадают с точками графика"
     }
   }
 }
