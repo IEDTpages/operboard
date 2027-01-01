@@ -1,6 +1,6 @@
 {
   "schema_version": 8,
-  "generated_at": "2027-01-01T12:55:58+00:00",
+  "generated_at": "2027-01-01T20:57:19+00:00",
   "data_as_of": "2026-12-31",
   "source_mode": "web_refresh",
   "report": {
@@ -39990,7 +39990,7 @@
   "status": {
     "key_rate": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:45:42+00:00",
+      "updated_at": "2027-01-01T20:34:09+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-30",
       "merged_latest": "2026-12-30",
@@ -39998,17 +39998,13 @@
       "changed_points": 0
     },
     "cpi": {
-      "state": "ok",
-      "updated_at": "2027-01-01T12:45:45+00:00",
-      "message": "Обновлено с веб-источника",
-      "fetched_latest": "2026-12-21",
-      "merged_latest": "2026-12-21",
-      "new_points": 0,
-      "changed_points": 0
+      "state": "error",
+      "updated_at": "2027-01-01T20:36:31+00:00",
+      "message": "HTTPSConnectionPool(host='m.bizon.ru', port=443): Max retries exceeded with url: /graph-ctl/rosstat_ipc_10299 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.bizon.ru', port=443) at 0x7f326812be00>, 'Connection to m.bizon.ru timed out. (connect timeout=45)'))"
     },
     "rubusd": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:45:43+00:00",
+      "updated_at": "2027-01-01T20:34:10+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-31",
       "merged_latest": "2026-12-31",
@@ -40017,7 +40013,7 @@
     },
     "rubeur": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:45:43+00:00",
+      "updated_at": "2027-01-01T20:34:10+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-31",
       "merged_latest": "2026-12-31",
@@ -40026,7 +40022,7 @@
     },
     "rubcny": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:45:43+00:00",
+      "updated_at": "2027-01-01T20:34:10+00:00",
       "message": "Обновлено с веб-источника",
       "fetched_latest": "2026-12-31",
       "merged_latest": "2026-12-31",
@@ -40035,42 +40031,42 @@
     },
     "brent": {
       "state": "error",
-      "updated_at": "2027-01-01T12:55:57+00:00",
+      "updated_at": "2027-01-01T20:57:19+00:00",
       "message": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/brent/lc91h'; rows=0; sample=[]; last=ProFinance brent: DOM-таблица найдена, но все ячейки пусты"
     },
     "urals": {
       "state": "error",
-      "updated_at": "2027-01-01T12:55:57+00:00",
+      "updated_at": "2027-01-01T20:57:19+00:00",
       "message": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/urals_med/lc91h'; rows=0; sample=[]; last=ProFinance urals: DOM-таблица найдена, но все ячейки пусты"
     },
     "ttf": {
       "state": "error",
-      "updated_at": "2027-01-01T12:55:57+00:00",
+      "updated_at": "2027-01-01T20:57:19+00:00",
       "message": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/ttfusd1000/lc91h'; rows=0; sample=[]; last=ProFinance ttf: DOM-таблица найдена, но все ячейки пусты"
     },
     "ara": {
       "state": "error",
-      "updated_at": "2027-01-01T12:55:57+00:00",
+      "updated_at": "2027-01-01T20:57:19+00:00",
       "message": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/coaleu/lc91h'; rows=0; sample=[]; last=ProFinance ara: DOM-таблица найдена, но все ячейки пусты"
     },
     "lme": {
       "state": "error",
-      "updated_at": "2027-01-01T12:55:57+00:00",
+      "updated_at": "2027-01-01T20:57:19+00:00",
       "message": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/aluminum/lc91h'; rows=0; sample=[]; last=ProFinance lme: DOM-таблица найдена, но все ячейки пусты"
     },
     "wheat": {
       "state": "error",
-      "updated_at": "2027-01-01T12:46:01+00:00",
-      "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))"
+      "updated_at": "2027-01-01T20:39:45+00:00",
+      "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by ConnectTimeoutError(<HTTPSConnection(host='iss.moex.com', port=443) at 0x7f3268129bb0>, 'Connection to iss.moex.com timed out. (connect timeout=45)'))"
     },
     "oil": {
       "state": "error",
-      "updated_at": "2027-01-01T12:46:09+00:00",
-      "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))"
+      "updated_at": "2027-01-01T20:42:06+00:00",
+      "message": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by ConnectTimeoutError(<HTTPSConnection(host='iss.moex.com', port=443) at 0x7f3268128c80>, 'Connection to iss.moex.com timed out. (connect timeout=45)'))"
     },
     "hormuz": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:55:58+00:00",
+      "updated_at": "2027-01-01T20:57:19+00:00",
       "message": "Обновлено с ArcGIS / IMF PortWatch",
       "fetched_latest": "2026-12-27",
       "merged_latest": "2026-12-27",
@@ -40079,7 +40075,7 @@
     },
     "production_index": {
       "state": "ok",
-      "updated_at": "2026-12-31T23:51:03+00:00",
+      "updated_at": "2027-01-01T20:47:34+00:00",
       "message": "Обновлено из официальной таблицы Росстата",
       "fetched_latest": "2026-09-30",
       "merged_latest": "2026-09-30",
@@ -40088,7 +40084,7 @@
     },
     "exports": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из ежемесячной книги внешней торговли товарами ЦБ РФ",
       "fetched_latest": "2026-10-31",
       "merged_latest": "2026-10-31",
@@ -40097,7 +40093,7 @@
     },
     "imports": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из ежемесячной книги внешней торговли товарами ЦБ РФ",
       "fetched_latest": "2026-10-31",
       "merged_latest": "2026-10-31",
@@ -40106,7 +40102,7 @@
     },
     "road_freight": {
       "state": "ok",
-      "updated_at": "2026-12-31T23:50:36+00:00",
+      "updated_at": "2027-01-01T20:47:05+00:00",
       "message": "Обновлено из официальной таблицы Росстата",
       "fetched_latest": "2026-09-30",
       "merged_latest": "2026-09-30",
@@ -40115,56 +40111,54 @@
     },
     "ati_ftl": {
       "state": "error",
-      "updated_at": "2027-01-01T12:45:53+00:00",
+      "updated_at": "2027-01-01T20:37:24+00:00",
       "message": "401 Client Error: Unauthorized for url: https://api.ati.su/index/license/v1/general_index_dynamic"
     },
     "erai_composite": {
-      "state": "ok",
-      "updated_at": "2027-01-01T12:46:13+00:00",
-      "message": "Обновлено из официального JSON index1520.com",
-      "fetched_latest": "2026-11-30",
-      "merged_latest": "2026-11-30",
-      "new_points": 0,
-      "changed_points": 0
+      "state": "stale",
+      "updated_at": "2027-01-01T20:46:35+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. официальный JSON: HTTPSConnectionPool(host='index1520.com', port=443): Max retries exceeded with url: /ajax/index-quotes.php?page=main&lang=ru (Caused by ConnectTimeoutError(<HTTPSConnection(host='index1520.com', port=443) at 0x7f326812a000>, 'Connection to index1520.com timed out. (connect timeout=45)')); резервный график: Page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://index1520.com/\", waiting until \"domcontentloaded\"\n",
+      "last_success_at": "2027-01-01T12:46:13+00:00",
+      "merged_latest": "2026-11-30"
     },
     "wci_composite": {
       "state": "stale",
-      "updated_at": "2027-01-01T12:46:13+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2027-01-01T04:07:25+00:00",
+      "updated_at": "2027-01-01T20:46:35+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2027-01-01T12:46:13+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_rotterdam": {
       "state": "stale",
-      "updated_at": "2027-01-01T12:46:13+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2027-01-01T04:07:25+00:00",
+      "updated_at": "2027-01-01T20:46:35+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2027-01-01T12:46:13+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_genoa": {
       "state": "stale",
-      "updated_at": "2027-01-01T12:46:13+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2027-01-01T04:07:25+00:00",
+      "updated_at": "2027-01-01T20:46:35+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2027-01-01T12:46:13+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_los_angeles": {
       "state": "stale",
-      "updated_at": "2027-01-01T12:46:13+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2027-01-01T04:07:25+00:00",
+      "updated_at": "2027-01-01T20:46:35+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2027-01-01T12:46:13+00:00",
       "merged_latest": "2026-11-26"
     },
     "wci_shanghai_new_york": {
       "state": "stale",
-      "updated_at": "2027-01-01T12:46:13+00:00",
-      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. Drewry WCI: недельные даты не совпадают с точками графика",
-      "last_success_at": "2027-01-01T04:07:25+00:00",
+      "updated_at": "2027-01-01T20:46:35+00:00",
+      "message": "Источник временно недоступен; сохранены последние успешно полученные данные. 429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "last_success_at": "2027-01-01T12:46:13+00:00",
       "merged_latest": "2026-11-26"
     },
     "macro_survey_cpi": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40173,7 +40167,7 @@
     },
     "macro_survey_key_rate": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40182,7 +40176,7 @@
     },
     "macro_survey_gdp": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40191,7 +40185,7 @@
     },
     "macro_survey_exports": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40200,7 +40194,7 @@
     },
     "macro_survey_imports": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40209,7 +40203,7 @@
     },
     "macro_survey_usdrub": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40218,7 +40212,7 @@
     },
     "macro_survey_oil": {
       "state": "ok",
-      "updated_at": "2027-01-01T12:46:14+00:00",
+      "updated_at": "2027-01-01T20:47:35+00:00",
       "message": "Обновлено из макроэкономического опроса Банка России",
       "fetched_latest": "2029-12-31",
       "merged_latest": "2029-12-31",
@@ -40228,20 +40222,22 @@
   },
   "refresh_summary": {
     "successes": 16,
-    "failures": 13,
-    "skipped": 2,
+    "failures": 15,
+    "skipped": 0,
     "total": 31,
     "actual_changed_points": 0,
-    "updated_at": "2027-01-01T12:55:58+00:00",
+    "updated_at": "2027-01-01T20:57:19+00:00",
     "failed_sources": {
+      "cpi": "HTTPSConnectionPool(host='m.bizon.ru', port=443): Max retries exceeded with url: /graph-ctl/rosstat_ipc_10299 (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.bizon.ru', port=443) at 0x7f326812be00>, 'Connection to m.bizon.ru timed out. (connect timeout=45)'))",
       "ati_ftl": "401 Client Error: Unauthorized for url: https://api.ati.su/index/license/v1/general_index_dynamic",
-      "wheat": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
-      "oil": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
-      "wci_composite": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_rotterdam": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_genoa": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_los_angeles": "Drewry WCI: недельные даты не совпадают с точками графика",
-      "wci_shanghai_new_york": "Drewry WCI: недельные даты не совпадают с точками графика",
+      "wheat": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/WHFOB.json?start=0&limit=100&iss.meta=off (Caused by ConnectTimeoutError(<HTTPSConnection(host='iss.moex.com', port=443) at 0x7f3268129bb0>, 'Connection to iss.moex.com timed out. (connect timeout=45)'))",
+      "oil": "HTTPSConnectionPool(host='iss.moex.com', port=443): Max retries exceeded with url: /iss/history/engines/stock/markets/index/securities/SOEXP.json?start=0&limit=100&iss.meta=off (Caused by ConnectTimeoutError(<HTTPSConnection(host='iss.moex.com', port=443) at 0x7f3268128c80>, 'Connection to iss.moex.com timed out. (connect timeout=45)'))",
+      "erai_composite": "официальный JSON: HTTPSConnectionPool(host='index1520.com', port=443): Max retries exceeded with url: /ajax/index-quotes.php?page=main&lang=ru (Caused by ConnectTimeoutError(<HTTPSConnection(host='index1520.com', port=443) at 0x7f326812a000>, 'Connection to index1520.com timed out. (connect timeout=45)')); резервный график: Page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://index1520.com/\", waiting until \"domcontentloaded\"\n",
+      "wci_composite": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_rotterdam": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_genoa": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_los_angeles": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "wci_shanghai_new_york": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
       "brent": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/brent/lc91h'; rows=0; sample=[]; last=ProFinance brent: DOM-таблица найдена, но все ячейки пусты",
       "urals": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/urals_med/lc91h'; rows=0; sample=[]; last=ProFinance urals: DOM-таблица найдена, но все ячейки пусты",
       "ttf": "Browser parser: таблица не заполнилась за 90 с; title='Charts'; url='https://www.profinance.ru/charts/ttfusd1000/lc91h'; rows=0; sample=[]; last=ProFinance ttf: DOM-таблица найдена, но все ячейки пусты",
